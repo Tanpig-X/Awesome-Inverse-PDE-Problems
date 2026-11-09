@@ -1,5 +1,13 @@
 # Change log
 
+## 2026-11-09
+
+- Added four verified journal studies: SINNs for boundary-observation inverse problems, MetaGen-LLM and DCDM with DGS for metamaterial inverse design, and ResFormer for control-oriented forcing reconstruction.
+- Expanded the archive from 221 to 225 studies and the 2025–2026 publication collection from 94 to 98. All additions are companion entries with primary-source metadata and verification dates.
+- Added the two publisher-linked SINNs and MetaGen repositories, bringing the author-associated code total from 95 to 97. Public source files were checked without claiming reproduction. No official implementation was verified for DCDM or the fluid-mechanics ResFormer.
+- Retained the 2023 SINN preprint as an earlier version. Distinguished November issue dates from verified online dates, including ResFormer's 4 November publication ahead of its 10 November issue.
+- Synchronized README tables, website counts and the update date. Existing records, quantitative benchmark data, branding and the page-view service are unchanged.
+
 ## 2026-11-02
 
 - Added three verified journal studies: SURGIN for subsurface multiphase-flow inversion, reinforcement learning for thermal metamaterial design, and PPO for airfoil pitching-moment control.
