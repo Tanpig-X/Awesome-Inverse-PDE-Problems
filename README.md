@@ -12,9 +12,9 @@ Zhentao Tan, Yuze Hao, Boyi Zou, Mingsheng Long, Yi Yang, and Gang Bao.
   <img src="docs/assets/survey-overview.png" alt="A unified framework for PDE-governed inverse problems, inverse design, and control" width="900">
 </p>
 
-The website provides a searchable archive of **225 studies**, including **97 papers with author-associated code**, together with [benchmarks and quantitative comparisons](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-results) and [method applicability](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-applicability).
+The website provides a searchable archive of **229 studies**, including **99 papers with author-associated code**, together with [benchmarks and quantitative comparisons](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-results) and [method applicability](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-applicability).
 
-**Latest update · 9 November 2026:** Added four verified journal studies on boundary-observation inverse problems, generative metamaterial design and control-oriented forcing reconstruction, with two author-associated code repositories. The archive now contains 225 studies, including 98 publications from 2025–2026. Earlier preprints and issue dates are recorded separately from verified online-publication dates.
+**Latest update · 16 November 2026.** Added four companion papers on boundary heat-transfer inversion, photonic inverse design and flow control. Two include author-linked code. The existing Diff-ANO entry now links to its journal publication.
 
 ## Contents
 
@@ -32,6 +32,8 @@ Recover unknown parameters, fields, or dynamics from observations. [Browse all p
 
 | Year | Venue | Paper | Code |
 | --- | --- | --- | --- |
+| 2026 | Inverse Problems | [Diff-ANO: Towards fast high-resolution ultrasound computed tomography via conditional consistency models and adjoint neural operators](https://doi.org/10.1088/1361-6420/aec045) | — |
+| 2026 | Discrete and Continuous Dynamical Systems - S | [Physics informed neural networks for solving inverse boundary-value problems of complex heat transfer](https://doi.org/10.3934/dcdss.2026273) | [Code](https://github.com/kuznetsovks17/PINN-for-inverse-boundary-complex-heat-transfer-problem) |
 | 2026 | Computer Methods in Applied Mechanics and Engineering | [Structure informed neural networks for boundary observation problems](https://doi.org/10.1016/j.cma.2026.119226) | [Code](https://github.com/jh6220/SINNs) |
 | 2026 | Journal of Hydrology | [SURGIN: SURrogate-guided Generative INversion for subsurface multiphase flow with quantified uncertainty](https://www.sciencedirect.com/science/article/pii/S0022169426012837) | [Code](https://github.com/fengzhao1239/SURGIN) |
 | 2026 | Nature Machine Intelligence | [Lagrangian–Eulerian learning of flow field and trajectories with TrajectoryFlowNet](https://www.nature.com/articles/s42256-026-01316-7) | [Code](https://github.com/WanJingdi/TrajectoryFlowNet) |
@@ -72,6 +74,7 @@ Find geometries, materials, or physical configurations that achieve a target res
 
 | Year | Venue | Paper | Code |
 | --- | --- | --- | --- |
+| 2026 | ACM Transactions on Design Automation of Electronic Systems | [PRISM: Photonics-Informed Inverse Lithography for Manufacturable Inverse-Designed Photonic Integrated Circuits](https://doi.org/10.1145/3831710) | — |
 | 2026 | npj Metamaterials | [Language-guided inverse design of multiclass metamaterials using generative artificial intelligence](https://www.nature.com/articles/s44455-026-00044-7) | [Code](https://github.com/xyzheng-ut/metagen) |
 | 2026 | Computer Methods in Applied Mechanics and Engineering | [Dual-Constrained Diffusion Model for Nonlinear Microstructure Inverse Design with Direct Evaluation](https://www.sciencedirect.com/science/article/pii/S0045782526005402) | — |
 | 2026 | Advanced Materials | [Autonomous Discovery of Multi‐Material Metamaterials With Programmable Multimodal Thermal Responses via Reinforcement Learning](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75546) | [Code](https://github.com/Lucx027/Inverse_design_agent) |
@@ -82,6 +85,7 @@ Find geometries, materials, or physical configurations that achieve a target res
 | 2026 | npj Computational Materials | [Physics-guided diffusion models for inverse design of disordered metamaterials](https://www.nature.com/articles/s41524-026-02328-y) | [Code](https://github.com/CMSL-HKUST/physics-guidance) |
 | 2026 | IEEE Transactions on Evolutionary Computation | [Neural Operator-enabled Topology-informed Evolutionary Strategy for PDE-Constrained Optimization](https://ieeexplore.ieee.org/document/11618686/) | [Code](https://github.com/xmh3698/notes-pde-opt) |
 | 2026 | Nature Computational Science | [Generative model for information metamaterial design](https://www.nature.com/articles/s43588-026-01025-6) | [Code](https://doi.org/10.24433/CO.0515873.v2) |
+| 2026 | Nature Communications | [MOCLIP: a foundation model for large-scale nanophotonic inverse design](https://doi.org/10.1038/s41467-026-76714-x) | [Code](https://github.com/RodionovSA/MOCLIP_release) |
 | 2026 | ICML | [Generative Inverse Design with Abstention via Diagonal Flow Matching](https://proceedings.mlr.press/v306/de-campos26a.html) | [Code](https://github.com/migueldecampos/diagcfm) |
 | 2026 | ICML | [AutoMS: Multi-Agent Evolutionary Search for Cross-Physics Inverse Microstructure Design](https://proceedings.mlr.press/v306/zhao26bh.html) | [Code](https://github.com/tuple1126/AutoMS) |
 | 2026 | CVPR | [PhysGen: Physically Grounded 3D Shape Generation for Industrial Design](https://openaccess.thecvf.com/content/CVPR2026/html/You_PhysGen_Physically_Grounded_3D_Shape_Generation_for_Industrial_Design_CVPR_2026_paper.html) | [Code](https://github.com/kasvii/PhysGen) |
@@ -114,6 +118,7 @@ Learn actions and policies that steer PDE-governed systems toward a desired stat
 
 | Year | Venue | Paper | Code |
 | --- | --- | --- | --- |
+| 2026 | Energies | [Heat Transfer and Drag Control in Tandem Circular Cylinders Using PPO-Based Deep Reinforcement Learning for Synthetic-Jet Actuation](https://doi.org/10.3390/en19225451) | — |
 | 2026 | Journal of Fluid Mechanics | [Forward and inverse resolvent modelling for instabilities and active control in compressible boundary layers using a Transformer neural operator](https://doi.org/10.1017/jfm.2026.12201) | — |
 | 2026 | Computers & Fluids (online) | [Deep reinforcement learning for airfoil pitching moment control](https://www.sciencedirect.com/science/article/pii/S0045793026003671) | [Code](https://github.com/TRPrasanna/PyFR/tree/neural_parallelenv) |
 | 2026 | Engineering Applications of Artificial Intelligence | [A framework for realisable data-driven active flow control using model predictive control applied to a simplified truck wake](https://doi.org/10.1016/j.engappai.2026.115580) | [Code](https://github.com/eaplab/A-framework-for-realisable-data-driven-active-flow-control-using-model-predictive-control) |

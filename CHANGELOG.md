@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-11-16
+
+- Added four companion studies on inverse heat transfer, photonic mask correction (PRISM), nanophotonic metasurface design (MOCLIP) and synthetic-jet control of tandem cylinders. The collection now covers 229 studies.
+- Updated the existing Diff-ANO entry with its accepted manuscript in *Inverse Problems* and retained the 2025 preprint link. The 2025–2026 publication collection now includes 103 studies.
+- Verified author-linked code for the inverse heat-transfer study and MOCLIP, bringing the total to 99 papers with code.
+
 ## 2026-11-09
 
 - Added four verified journal studies: SINNs for boundary-observation inverse problems, MetaGen-LLM and DCDM with DGS for metamaterial inverse design, and ResFormer for control-oriented forcing reconstruction.
