@@ -12,9 +12,9 @@ Zhentao Tan, Yuze Hao, Boyi Zou, Mingsheng Long, Yi Yang, and Gang Bao.
   <img src="docs/assets/survey-overview.png" alt="A unified framework for PDE-governed inverse problems, inverse design, and control" width="900">
 </p>
 
-The website provides a searchable archive of **229 studies**, including **99 papers with author-associated code**, together with [benchmarks and quantitative comparisons](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-results) and [method applicability](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-applicability).
+The website provides a searchable archive of **233 studies**, including **101 papers with author-associated code**, together with [benchmarks and quantitative comparisons](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-results) and [method applicability](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-applicability).
 
-**Latest update · 16 November 2026.** Added four companion papers on boundary heat-transfer inversion, photonic inverse design and flow control. Two include author-linked code. The existing Diff-ANO entry now links to its journal publication.
+**Latest update · 23 November 2026.** Added four companion studies on emission inversion, photonic and phononic inverse design, and rotating-detonation control, including one accepted paper. Two additions include author-associated code.
 
 ## Contents
 
@@ -24,7 +24,7 @@ The website provides a searchable archive of **229 studies**, including **99 pap
 - [Contributing](#contributing)
 - [Citation](#citation)
 
-The tables below highlight recently verified publications from 2025–2026. [Browse the published-paper collection →](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-gallery?collection=published&sort=newest) Code links point to author-associated repositories or official archives. A dash means that no public implementation has been verified in this collection.
+The tables below highlight recently verified publications and accepted papers from 2025–2026. [Browse the published-paper collection →](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-gallery?collection=published&sort=newest) Code links point to author-associated repositories or official archives. A dash means that no public implementation has been verified in this collection.
 
 ## Inverse Problems
 
@@ -32,6 +32,7 @@ Recover unknown parameters, fields, or dynamics from observations. [Browse all p
 
 | Year | Venue | Paper | Code |
 | --- | --- | --- | --- |
+| 2026 | Atmospheric Chemistry and Physics | [Physics-constrained inverse neural estimation (PINE) of NOx emission spatial patterns from TROPOMI NO2 columns over the North China Plain](https://acp.copernicus.org/articles/26/16125/2026/acp-26-16125-2026.html) | [Code](https://doi.org/10.5281/zenodo.23681855) |
 | 2026 | Inverse Problems | [Diff-ANO: Towards fast high-resolution ultrasound computed tomography via conditional consistency models and adjoint neural operators](https://doi.org/10.1088/1361-6420/aec045) | — |
 | 2026 | Discrete and Continuous Dynamical Systems - S | [Physics informed neural networks for solving inverse boundary-value problems of complex heat transfer](https://doi.org/10.3934/dcdss.2026273) | [Code](https://github.com/kuznetsovks17/PINN-for-inverse-boundary-complex-heat-transfer-problem) |
 | 2026 | Computer Methods in Applied Mechanics and Engineering | [Structure informed neural networks for boundary observation problems](https://doi.org/10.1016/j.cma.2026.119226) | [Code](https://github.com/jh6220/SINNs) |
@@ -74,6 +75,8 @@ Find geometries, materials, or physical configurations that achieve a target res
 
 | Year | Venue | Paper | Code |
 | --- | --- | --- | --- |
+| 2026 | Journal of Physics D: Applied Physics | [Spectral prediction and inverse design of multimode-coupled topological photonic crystal structures based on Fourier feature encoding](https://iopscience.iop.org/article/10.1088/1361-6463/aec026) | — |
+| 2026 | Physical Review Applied (accepted) | [Inverse design of topological interface and corner states in two-dimensional phononic crystals via deep learning](https://journals.aps.org/prapplied/accepted/10.1103/rbyr-f3wj) | — |
 | 2026 | ACM Transactions on Design Automation of Electronic Systems | [PRISM: Photonics-Informed Inverse Lithography for Manufacturable Inverse-Designed Photonic Integrated Circuits](https://doi.org/10.1145/3831710) | — |
 | 2026 | npj Metamaterials | [Language-guided inverse design of multiclass metamaterials using generative artificial intelligence](https://www.nature.com/articles/s44455-026-00044-7) | [Code](https://github.com/xyzheng-ut/metagen) |
 | 2026 | Computer Methods in Applied Mechanics and Engineering | [Dual-Constrained Diffusion Model for Nonlinear Microstructure Inverse Design with Direct Evaluation](https://www.sciencedirect.com/science/article/pii/S0045782526005402) | — |
@@ -118,6 +121,7 @@ Learn actions and policies that steer PDE-governed systems toward a desired stat
 
 | Year | Venue | Paper | Code |
 | --- | --- | --- | --- |
+| 2026 | Physical Review Fluids | [Timescale separation enables deep reinforcement learning control of rotating detonation engine mode transitions](https://journals.aps.org/prfluids/abstract/10.1103/t7hy-55bc) | [Code](https://github.com/KristianHolme/DRL_RDE_paper_code) |
 | 2026 | Energies | [Heat Transfer and Drag Control in Tandem Circular Cylinders Using PPO-Based Deep Reinforcement Learning for Synthetic-Jet Actuation](https://doi.org/10.3390/en19225451) | — |
 | 2026 | Journal of Fluid Mechanics | [Forward and inverse resolvent modelling for instabilities and active control in compressible boundary layers using a Transformer neural operator](https://doi.org/10.1017/jfm.2026.12201) | — |
 | 2026 | Computers & Fluids (online) | [Deep reinforcement learning for airfoil pitching moment control](https://www.sciencedirect.com/science/article/pii/S0045793026003671) | [Code](https://github.com/TRPrasanna/PyFR/tree/neural_parallelenv) |

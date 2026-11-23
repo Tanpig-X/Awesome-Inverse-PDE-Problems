@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-11-23
+
+- Added PINE-NOx emission inversion, Fourier-encoded photonic inverse design and moving-frame reinforcement learning for rotating-detonation control, published on 16–19 November 2026. Added a phononic inverse-design paper accepted by Physical Review Applied on 19 November, with its acceptance status displayed.
+- Expanded the archive to 233 studies, including 80 companion additions and 106 publications from 2025–2026.
+- Added the publisher-linked PINE-NOx inference archive and the authors’ RDE training and analysis repository, bringing the code total to 101 papers.
+
 ## 2026-11-16
 
 - Added four companion studies on inverse heat transfer, photonic mask correction (PRISM), nanophotonic metasurface design (MOCLIP) and synthetic-jet control of tandem cylinders. The collection now covers 229 studies.
