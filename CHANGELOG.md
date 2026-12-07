@@ -1,5 +1,17 @@
 # Change log
 
+## 2026-12-07
+
+- Added four companion studies: equivariant LES equation discovery (Journal of Fluid Mechanics, online 3 December), physics-guided Voronoi shape-memory-polymer design (ACS Applied Materials & Interfaces, 1 December), neural heterogeneous metamaterial design (SIGGRAPH Asia Conference Papers, 30 November), and stability-certified PDE boundary control (arXiv preprint, 27 November).
+- Verified the turbulence study's author-associated code repository and its paper-specific notebooks and subgrid-model source. The archive now contains 240 studies, 87 companion additions, 113 publications from 2025–2026 and 103 papers with author-associated code.
+- Preserved the pending 30 November additions and existing quantitative evidence. The control preprint is excluded from the published-paper filter.
+
+## 2026-11-30
+
+- Added three companion studies on Woods–Saxon parameter identification, PVDM airfoil inverse design and multi-agent wing separation control. Their journal dates are 23 November, 3 November and 27 July 2026, respectively.
+- Updated PDEformer-2 to its National Science Review publication and Diff-ANO to its Inverse Problems version of record, retaining the earlier preprint dates and sources.
+- Verified the publisher-linked PVDM implementation and refreshed the existing PDEformer-2 code check. The archive now contains 236 studies, 83 companion additions, 110 publications from 2025–2026 and 102 papers with author-associated code.
+
 ## 2026-11-23
 
 - Added PINE-NOx emission inversion, Fourier-encoded photonic inverse design and moving-frame reinforcement learning for rotating-detonation control, published on 16–19 November 2026. Added a phononic inverse-design paper accepted by Physical Review Applied on 19 November, with its acceptance status displayed.
