@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-12-14
+
+- Added four companion studies: scalable wave-scattering inverse design (ACS Photonics), convection boundary control (International Journal of Heat and Fluid Flow), interface-flux reconstruction (arXiv) and structure-preserving learned Maxwell solvers (arXiv).
+- Verified two author-associated implementations, SPLG-FDTD and RBC-GRU_MARL. The archive now contains 244 studies, 91 companion additions, 115 publications from 2025–2026 and 105 papers with author-associated code.
+- Retained month precision for the convection paper's December issue. The two preprints are excluded from the published-paper filter. The LA-FEM repository named by its authors could not be verified as publicly accessible, so no Code link is indexed.
+
 ## 2026-12-07
 
 - Added four companion studies: equivariant LES equation discovery (Journal of Fluid Mechanics, online 3 December), physics-guided Voronoi shape-memory-polymer design (ACS Applied Materials & Interfaces, 1 December), neural heterogeneous metamaterial design (SIGGRAPH Asia Conference Papers, 30 November), and stability-certified PDE boundary control (arXiv preprint, 27 November).

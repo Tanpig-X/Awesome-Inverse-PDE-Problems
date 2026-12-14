@@ -12,9 +12,9 @@ Zhentao Tan, Yuze Hao, Boyi Zou, Mingsheng Long, Yi Yang, and Gang Bao.
   <img src="docs/assets/survey-overview.png" alt="A unified framework for PDE-governed inverse problems, inverse design, and control" width="900">
 </p>
 
-The website provides a searchable archive of **240 studies**, including **103 papers with author-associated code**, together with [benchmarks and quantitative comparisons](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-results) and [method applicability](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-applicability).
+The website provides a searchable archive of **244 studies**, including **105 papers with author-associated code**, together with [benchmarks and quantitative comparisons](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-results) and [method applicability](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-applicability).
 
-**Latest update · 7 December 2026.** Added three published studies on turbulence equation discovery and mechanical metamaterial inverse design, plus a stability-certified PDE control preprint. The turbulence study includes verified author-associated code.
+**Latest update · 14 December 2026.** Added two journal papers on wave-scattering inverse design and convection control, plus two preprints on interface-flux reconstruction and learned Maxwell solvers. Two additions include verified author-associated code.
 
 ## Contents
 
@@ -24,7 +24,7 @@ The website provides a searchable archive of **240 studies**, including **103 pa
 - [Contributing](#contributing)
 - [Citation](#citation)
 
-The tables below highlight recently verified publications and accepted papers from 2025–2026. [Browse the published-paper collection →](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-gallery?collection=published&sort=newest) Code links point to author-associated repositories or official archives. A dash means that no public implementation has been verified in this collection.
+The tables below highlight recently verified studies from 2025–2026, with preprints explicitly labelled. [Browse the published-paper collection →](https://tanpig-x.github.io/Awesome-Inverse-PDE-Problems/#view-gallery?collection=published&sort=newest) Code links point to author-associated repositories or official archives. A dash means that no public implementation has been verified in this collection.
 
 ## Inverse Problems
 
@@ -32,6 +32,7 @@ Recover unknown parameters, fields, or dynamics from observations. [Browse all p
 
 | Year | Venue | Paper | Code |
 | --- | --- | --- | --- |
+| 2026 | arXiv (preprint) | [A Learning-Automated finite element method for electrical interface problems with an unknown flux jump](https://arxiv.org/abs/2612.13393) | — |
 | 2026 | Journal of Fluid Mechanics | [Physics-informed data-driven inference of an interpretable equivariant large eddy simulation model of two-dimensional incompressible fluid turbulence](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/physicsinformed-datadriven-inference-of-an-interpretable-equivariant-large-eddy-simulation-model-of-twodimensional-incompressible-fluid-turbulence/3659EADFE8C4E1F9B6B0E7B64D087C92) | [Code](https://github.com/cdggt/jax-cfd-sgs) |
 | 2026 | Machine Learning: Science and Technology | [Probabilistic physics-informed neural solvers for Woods–Saxon parameter identification: a coupled forward–inverse approach](https://iopscience.iop.org/article/10.1088/2632-2153/aec062) | — |
 | 2026 | Atmospheric Chemistry and Physics | [Physics-constrained inverse neural estimation (PINE) of NOx emission spatial patterns from TROPOMI NO2 columns over the North China Plain](https://acp.copernicus.org/articles/26/16125/2026/acp-26-16125-2026.html) | [Code](https://doi.org/10.5281/zenodo.23681855) |
@@ -78,6 +79,8 @@ Find geometries, materials, or physical configurations that achieve a target res
 
 | Year | Venue | Paper | Code |
 | --- | --- | --- | --- |
+| 2026 | ACS Photonics | [Inductively Scalable, Single-Step Neural Surrogates for Wave-Scattering Inverse Problems](https://doi.org/10.1021/acsphotonics.6c02104) | — |
+| 2026 | arXiv (preprint) | [Structure-preserving learned Maxwell solvers for three-dimensional inverse design](https://arxiv.org/abs/2612.15160) | [Code](https://github.com/hyoseokp/SPLG-FDTD) |
 | 2026 | ACS Applied Materials & Interfaces | [Physics-Guided Inverse Design of Programmable Voronoi Metamaterials Enabled by Shape Memory Polymers](https://doi.org/10.1021/acsami.6c19421) | — |
 | 2026 | SIGGRAPH Asia | [Neural Surrogate-Driven Inverse Design of Nonlinear Heterogeneous Metamaterials](https://doi.org/10.1145/3829340.3842361) | — |
 | 2026 | Advanced Science | [Accelerating High‐Fidelity Airfoil Design via Physics‐Informed Video Diffusion Model](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78532) | [Code](https://github.com/insightlab-CG-3DV/diffusion-model-of-inversely-design-airfoil-flowcontours) |
@@ -127,6 +130,7 @@ Learn actions and policies that steer PDE-governed systems toward a desired stat
 
 | Year | Venue | Paper | Code |
 | --- | --- | --- | --- |
+| 2026 | International Journal of Heat and Fluid Flow | [Deep reinforcement learning with spatial and temporal awareness for active boundary control of buoyancy-driven convection](https://www.sciencedirect.com/science/article/pii/S0142727X26005163) | [Code](https://github.com/gmcavallazzi/RBC-GRU_MARL) |
 | 2026 | arXiv (preprint) | [Stability-Certified Imitation Learning for Boundary Control of Reaction–Diffusion PDEs](https://arxiv.org/abs/2611.36755) | — |
 | 2026 | Journal of Fluid Mechanics | [Flow separation control of an infinite wing section via multi-agent reinforcement learning](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/flow-separation-control-of-an-infinite-wing-section-via-multiagent-reinforcement-learning/2CA3A8E17ABED5D3B77A922D2A3ADE5E) | — |
 | 2026 | Physical Review Fluids | [Timescale separation enables deep reinforcement learning control of rotating detonation engine mode transitions](https://journals.aps.org/prfluids/abstract/10.1103/t7hy-55bc) | [Code](https://github.com/KristianHolme/DRL_RDE_paper_code) |
